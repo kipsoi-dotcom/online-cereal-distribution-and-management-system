@@ -1,0 +1,94 @@
+/* 🌾 AGRICULTURE THEME – Green + Farm vibes */
+
+body {
+    background: #f5f7f0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg, #2e7d32, #66bb6a) !important;
+    border-bottom: 4px solid #1b5e20;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+/* CARDS */
+.card {
+    border-radius: 12px;
+    border: none;
+    background: #ffffff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* HEADERS INSIDE CARDS */
+.card h5, .card h6 {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+/* TABLES */
+.table {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #e8f5e9 !important;
+    color: #1b5e20 !important;
+    font-weight: 600 !important;
+}
+
+/* BUTTONS */
+.btn-primary {
+    background: #2e7d32 !important;
+    border-color: #1b5e20 !important;
+    font-weight: 600 !important;
+}
+.btn-warning {
+    background: #f9a825 !important;
+    border-color: #f57f17 !important;
+}
+.btn-success {
+    background: #388e3c !important;
+    border-color: #1b5e20 !important;
+}
+.btn-danger {
+    background: #c62828 !important;
+}
+
+/* QUICK ACTION BOX */
+.quick-btns .btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: 600;
+}
+
+/* DASHBOARD STAT CARDS */
+.card-compact {
+    background: #ffffff;
+    border-left: 6px solid #2e7d32;
+    padding: 1rem;
+}
+
+/* PIE CHART + LINE */
+.chart-wrap {
+    background: white;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+/* LOW-STOCK BADGE */
+.badge.bg-danger {
+    background: #d32f2f !important;
+}
+
+/* AGRI ICON STYLING */
+.agri-icon {
+    color: #2e7d32;
+    font-size: 2rem;
+}

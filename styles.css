@@ -1,0 +1,35 @@
+/* agriculture vibes theme - styles.css */
+:root{
+  --green-700: #176f3b;
+  --green-500: #2a9d4a;
+  --gold: #d1b26a;
+  --bg: #f6f7f2;
+  --card: #ffffff;
+}
+body.site-bg {
+  background: linear-gradient(180deg, #f3f7f1 0%, #eef3ec 100%);
+  color: #1f2937;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.site-header{
+  background: linear-gradient(90deg, rgba(23,111,59,1), rgba(42,157,74,1));
+  color: #fff;
+  position: sticky;
+  top:0;
+  z-index: 40;
+}
+.site-header .brand-title{ font-weight:700; font-size:1rem; color:#fff; }
+.site-header .brand-sub{ font-size:.78rem; color: rgba(255,255,255,0.85); margin-top:2px; }
+.nav-link{ color: rgba(255,255,255,0.92) !important; margin-right: .35rem; }
+.nav-link:hover{ text-decoration: underline; color:#fff !important; }
+.site-main{ padding: 30px 0; min-height: calc(100vh - 220px); }
+.card-compact { background: var(--card); border-radius: 12px; padding: 1rem; box-shadow: 0 6px 24px rgba(15,23,42,0.06); }
+.stat{ font-size: 1.6rem; font-weight:700; color: var(--green-700); }
+.small-muted{ color:#6b7280; font-size:.9rem; }
+.chart-wrap{ background:#fff; border-radius:10px; padding:12px; box-shadow: 0 6px 18px rgba(15,23,42,0.04); }
+.btn-cta { background: var(--gold); color: #222; border: none; font-weight:600; }
+.table-dark.table-hover>tbody>tr:hover{ background: rgba(42,157,74,0.06); }
+.footer { background: #0f1724; color: #9ca3af; padding: 20px 0; }
+.small-muted{ color:#6b7280; }
+.text-gold{ color: var(--gold); font-weight:700; }
+.badge-low{ background:#f43f5e; color:#fff; }

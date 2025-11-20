@@ -1,0 +1,12 @@
+﻿# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+
+# IDE/project folders
+vendor/
+node_modules/
+.idea/
